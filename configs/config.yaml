@@ -1,0 +1,11 @@
+data_path: "data/raw_logs/"
+processed_path: "data/processed/"
+model_path: "models/anomaly_model.joblib"
+scaler_path: "models/scaler.joblib"
+threshold_path: "models/threshold.joblib"
+log_file: "logs/system.log"
+
+training:
+  test_size: 0.2
+  random_state: 42
+  contamination: 0.01   # try 1% to start
